@@ -1,3 +1,4 @@
+代码示例
 ```html
 <input id="displayType" name="displayType" 
        type="text" 
@@ -11,3 +12,5 @@
        class="form-control" style="width:200px;" 
 /> 
 ```
+
+属性
