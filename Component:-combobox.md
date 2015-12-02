@@ -1,4 +1,4 @@
-代码示例
+Code
 ```html
 <input id="displayType" name="displayType" 
        type="text" 
@@ -13,4 +13,4 @@
 /> 
 ```
 
-属性
+Attributes
