@@ -15,6 +15,9 @@ Code
 ```
 
 Attributes  
-x-dom-combobox-empty-item-text 空白内容显示的文本信息
-x-dom-combobox-icon-hidden 隐藏图标  
-x-dom-callback 调用函数 
+
+| Name                           | Description           |
+| :--                            | :--                   |  
+| x-dom-combobox-empty-item-text | 空白内容显示的文本信息  |
+| x-dom-combobox-icon-hidden     | 隐藏图标               |
+| x-dom-callback                 | 调用函数               |
