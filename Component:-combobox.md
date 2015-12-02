@@ -15,3 +15,4 @@ Code
 ```
 
 Attributes
+x-dom-combobox-empty-item-text 空白内容显示的文本信息
